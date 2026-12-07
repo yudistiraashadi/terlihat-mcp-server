@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.terlihat/terlihat-com",
+  "title": "Terlihat.com AI Search & AEO Tools",
+  "description": "Read-only AI search readiness, sitemap, JSON-LD, Domain Rating, and Terlihat.com agency facts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://terlihat.com",
+  "icons": [
+    {
+      "src": "https://terlihat.com/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://terlihat.com/mcp"
+    }
+  ]
+}
