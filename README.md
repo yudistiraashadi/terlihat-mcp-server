@@ -52,3 +52,9 @@ The canonical Official MCP Registry manifest is included in [`server.json`](serv
 ## License
 
 MIT — Copyright (c) 2026 [Terlihat.com](https://terlihat.com).
+
+## Related Open Assets
+
+- **Open-Source Agent Skill (`SKILL.md`):** https://github.com/yudistiraashadi/terlihat-aeo-skill
+- **Interactive Indonesia AI Search Benchmark (Hugging Face Space):** https://huggingface.co/spaces/distra96/indonesia-ai-search-visibility-benchmark
+- **Open Benchmark Dataset (Zenodo DOI):** https://doi.org/10.5281/zenodo.24924102
